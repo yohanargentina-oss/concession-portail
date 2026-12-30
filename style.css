@@ -1,0 +1,10 @@
+/* La page de concessionairediamond.fr, avec les valeurs de sa feuille d'origine. */
+@font-face{font-family:"Bebas Neue";src:url(polices/BebasNeue-400.woff2) format("woff2");font-display:swap}
+*{box-sizing:border-box;margin:0}body{background:#000;color:#f8f8f8;font:400 16px/1.5 "Bebas Neue",sans-serif}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.landing-container{display:flex;flex-direction:column;min-height:100svh;background:#000}.divider{align-self:center;width:80%;height:1px;background:#fff3}
+.logo-section{position:relative;display:flex;flex:1 1 0px;min-height:max-content;justify-content:center;align-items:center;padding:2rem;overflow:hidden}.logo-section::before{content:"";position:absolute;inset:0;background:radial-gradient(circle,#2828284d,#0000 70%);opacity:0;transition:opacity .5s}.logo-section:hover::before{opacity:1}
+.logo-link{z-index:2;color:inherit;text-decoration:none}.logo-link:focus-visible{outline:2px solid #f6e471;outline-offset:8px}.logo-container{display:flex;flex-direction:column;align-items:center;gap:1.5rem}.logo-image{max-width:250px;height:auto;transition:transform .3s}.logo-link:hover .logo-image{transform:scale(1.05)}
+.logo-text{display:flex;flex-direction:column;align-items:center}.visit-text{margin-bottom:.5rem;font-size:1rem;letter-spacing:3px;opacity:.7}.brand-text{font-size:2rem;letter-spacing:2px}
+.gold :is(.visit-text,.brand-text){background:linear-gradient(45deg,#bf953f,#fcf6ba,#b38728,#fbf5b7,#aa771c);-webkit-background-clip:text;background-clip:text;color:transparent}.white :is(.visit-text,.brand-text){text-shadow:0 0 3px #ffffff4d}
+@media(min-width:768px){.landing-container{flex-direction:row}.divider{width:1px;height:80vh}.logo-image{max-width:300px}.brand-text{font-size:2.5rem}}@media(min-width:1024px){.logo-image{max-width:350px}.brand-text{font-size:3rem}}
